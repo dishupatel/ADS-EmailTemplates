@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html
+  lang="en"
+  xmlns="http://www.w3.org/1999/xhtml"
+  xmlns:v="urn:schemas-microsoft-com:vml"
+  xmlns:o="urn:schemas-microsoft-com:office:office"
+>
+  <head></head>
+  <head>
+    <!--[if gte mso 9
+      ]><xml>
+        <o:OfficeDocumentSettings>
+          <o:AllowPNG />
+          <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+      </xml><!
+    [endif]-->
+    <title>Lexington Toyota | Tire Alignment Special!</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="format-detection"
+      content="telephone=no, date=no, address=no, email=no, url=no"
+    />
+    <meta name="x-apple-disable-message-reformatting" />
+
+    <!-- 
+        For clients that do support CSS in the head 
+    -->
+
+    <style type="text/css">
+      /* By default we turn off hover effects on links, your design may have it differently */
+      a:hover {
+        text-decoration: none !important;
+      }
+
+      /* This snippet removed random blue links on Apple Devices */
+      a[x-apple-data-detectors] {
+        color: inherit !important;
+        text-decoration: none !important;
+      }
+
+      /* This will stop email clients adding random styling to phone numbers */
+      a[href^="tel"]:hover {
+        text-decoration: none !important;
+      }
+
+      /* We want all our links and images to not have hidden borders, so they fit snugly in the design */
+      a img {
+        border: none;
+      }
+
+      /* Since we're using semantic HTML markup, we want to reset our paragraphs and headings to not have margins by default, if the design needs them we'll add them inline */
+      p {
+        margin: 0;
+        padding: 0;
+        margin-bottom: 0;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        margin: 0;
+        padding: 0;
+        margin-bottom: 0;
+      }
+
+      /* Force Outlook to use our line-heights as an exact value rather than a minimum */
+      table td {
+        mso-line-height-rule: exactly;
+      }
+
+      /* Collapse borders on tables so there are no gaps in Outlook */
+      table {
+        border-collapse: collapse;
+      }
+
+      /* This snippet removed random blue links on Apple Devices */
+      #emailBody #emailWrapper [x-apple-data-detectors] {
+        color: inherit !important;
+        text-decoration: inherit !important;
+      }
+    </style>
+  </head>
+
+  <body
+    id="emailBody"
+    class="body"
+    xml:lang="en"
+    bgcolor="515151"
+    style="
+      background-color: #515151;
+      margin: 0;
+      padding: 0;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    "
+  >
+    <div
+      role="article"
+      aria-roledescription="email"
+      aria-label="email name"
+      lang="en"
+      dir="ltr"
+    >
+      <table
+        role="presentation"
+        cellpadding="0"
+        cellspacing="0"
+        width="100%"
+        border="0"
+        bgcolor="515151"
+        style="width: 100%; background-color: #515151"
+      >
+        <tr>
+          <td width="100%" valign="top" align="center" style="width: 100%">
+            <!--
+                Main Table
+            -->
+            <table
+              role="presentation"
+              cellpadding="0"
+              cellspacing="0"
+              width="650"
+              border="0"
+              bgcolor="ffffff"
+              style="background-color: #ffffff"
+            >
+              <tr>
+                <td width="650">
+                  <!-- 
+                      Image (Hero)
+                  -->
+                  <table
+                    role="presentation"
+                    cellpadding="0"
+                    cellspacing="0"
+                    width="650"
+                    border="0"
+                  >
+                    <tr>
+                      <td width="650" align="center">
+                        <a
+                          href="https://www.lexingtontoyota.com?utm_source=automotive-digital-services&utm_medium=email&utm_campaign=tire-alignment"
+                          rel="noopener noreferrer"
+                          target="_blank"
+                        >
+                          <img
+                            src="https://ks-img.automotivedigitalservices-campaigns.com/2026/LXT/0326-spring-tle/tire-alignment/0326---LXT---Alignment-119_01.jpg"
+                            alt="Save big for Spring!"
+                            width="650"
+                            style="display: block; border: 0px; width: 650px"
+                        /></a>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <!-- 
+                      Image and Couopon (Button - Schedule Service Online)
+                  -->
+                  <table
+                    role="presentation"
+                    cellpadding="0"
+                    cellspacing="0"
+                    width="650"
+                    border="0"
+                  >
+                    <tr>
+                      <td
+                        width="650"
+                        align="center"
+                        style="padding-top: 0px; padding-bottom: 0px"
+                      >
+                        <a
+                          href="https://www.lexingtontoyota.com/service/schedule-service/?utm_source=automotive-digital-services&utm_medium=email&utm_campaign=tire-alignment"
+                          rel="noopener noreferrer"
+                          target="_blank"
+                        >
+                          <img
+                            src="https://ks-img.automotivedigitalservices-campaigns.com/2026/LXT/0326-spring-tle/tire-alignment/0326---LXT---Alignment-119_02.jpg"
+                            alt="Schedule Service Online"
+                            width="650"
+                            style="display: block; border: 0px; width: 650px"
+                        /></a>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <!--
+                      Text
+                  -->
+                  <table
+                    role="presentation"
+                    cellpadding="0"
+                    cellspacing="0"
+                    width="650"
+                    style="border: 0;
+                    background-color: #318310;"
+                  >
+                    <tr>
+                      <td width="650" align="center">
+                        <table
+                          role="presentation"
+                          cellpadding="0"
+                          cellspacing="0"
+                          width="550"
+                          border="0"
+                        >
+                          <tr>
+                            <td width="550" style="padding-bottom: 5px">
+                              <p
+                                style="
+                                  margin: 15px 0px;
+                                  font-family: sans-serif, 'Toyota Type';
+                                  font-size: 14px;
+                                  line-height: 20px;
+                                  font-weight: 400;
+                                  color: #ffffff;
+                                  text-align: left;
+                                "
+                              >
+                                Plus tax & applicable fees. Valid on Toyota
+                                models only. Must present coupon at time of
+                                service write-up. Not valid with any other
+                                offers or discounts and does not apply to any
+                                prior purchase. Other restrictions may apply,
+                                see Service Advisor for details. Offer valid
+                                only on your [YEAR] Toyota [MODEL] with VIN
+                                [VIN].
+                                <b>Offer expires 3/31/2026.</b>
+                              </p>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <!-- 
+                      Image (Button - Schedule Service Online)
+                  -->
+                  <table
+                    role="presentation"
+                    cellpadding="0"
+                    cellspacing="0"
+                    width="650"
+                    border="0"
+                  >
+                    <tr>
+                      <td
+                        width="650"
+                        align="center"
+                        style="padding-top: 0px; padding-bottom: 0px"
+                      >
+                        <a
+                          href="https://www.lexingtontoyota.com/service/schedule-service/?utm_source=automotive-digital-services&utm_medium=email&utm_campaign=tire-alignment"
+                          rel="noopener noreferrer"
+                          target="_blank"
+                        >
+                          <img
+                            src="https://ks-img.automotivedigitalservices-campaigns.com/2026/LXT/0326-spring-tle/tire-alignment/0326---LXT---Alignment-119_04.jpg"
+                            alt="Schedule Service Online"
+                            width="650"
+                            style="display: block; border: 0px; width: 650px"
+                        /></a>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <!-- 
+                      Image (Button - CLICK TO CALL)
+                  -->
+                  <table
+                    role="presentation"
+                    cellpadding="0"
+                    cellspacing="0"
+                    width="650"
+                    border="0"
+                  >
+                    <tr>
+                      <td
+                        width="650"
+                        align="center"
+                        style="padding-top: 0px; padding-bottom: 0px"
+                      >
+                        <a
+                          href="tel:7818617400"
+                          target="_blank">
+                          <img
+                            src="https://ks-img.automotivedigitalservices-campaigns.com/2026/LXT/0326-spring-tle/tire-alignment/0326---LXT---Alignment-119_05.jpg"
+                            alt="Click to Call"
+                            width="650"
+                            style="display: block; border: 0px; width: 650px"
+                        /></a>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <!-- 
+                      Image (Button - SERVICE SPECIALS)
+                  -->
+                  <table
+                    role="presentation"
+                    cellpadding="0"
+                    cellspacing="0"
+                    width="650"
+                    border="0"
+                  >
+                    <tr>
+                      <td
+                        width="650"
+                        align="center"
+                        style="padding-top: 0px; padding-bottom: 0px"
+                      >
+                        <a
+                          href="https://www.lexingtontoyota.com/specials/service/?utm_source=automotive-digital-services&utm_medium=email&utm_campaign=tire-alignment"
+                          rel="noopener noreferrer"
+                          target="_blank"
+                        >
+                          <img
+                            src="https://ks-img.automotivedigitalservices-campaigns.com/2026/LXT/0326-spring-tle/tire-alignment/0326---LXT---Alignment-119_06.jpg"
+                            alt="Service Specials"
+                            width="650"
+                            style="display: block; border: 0px; width: 650px"
+                        /></a>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <!--
+                      ** FOOTER **
+                  -->
+                  <table
+                    role="presentation"
+                    cellpadding="0"
+                    cellspacing="0"
+                    width="650"
+                    border="0"
+                  >
+                    <tr>
+                      <td
+                        width="650"
+                        align="center"
+                        style="padding-top: 0px; padding-bottom: 0px"
+                      >
+                        <a
+                          href="https://www.lexingtontoyota.com?utm_source=automotive-digital-services&utm_medium=email&utm_campaign=tire-alignment"
+                          rel="noopener noreferrer"
+                          target="_blank"
+                        >
+                          <img
+                            src="https://ks-img.automotivedigitalservices-campaigns.com/2026/LXT/0326-spring-tle/tire-alignment/0326---LXT---Alignment-119_07.jpg"
+                            alt="Lexington Toyota. Visit our website."
+                            width="650"
+                            style="display: block; border: 0px; width: 650px"
+                        /></a>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>
